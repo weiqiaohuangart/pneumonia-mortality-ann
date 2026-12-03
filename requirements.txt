@@ -1,0 +1,8 @@
+# ANN 院内死亡风险预测应用依赖
+# scikit-learn 版本必须与模型训练环境一致（模型由 sklearn 1.7.1 训练）
+scikit-learn==1.7.1
+streamlit>=1.40
+shap>=0.45
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
