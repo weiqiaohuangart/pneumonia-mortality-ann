@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 虚拟环境
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 数据与中间产物（含患者隐私 / 体积大，不进仓库）
+*.csv
+*.xlsx
+*.parquet
+*.h5
+*.hdf5
+*.db
+*.sqlite3
+*.npy
+*.npz
+
+# 注意：model.pkl / *.joblib 是 Streamlit 部署必需的模型文件，
+# 必须提交到仓库，因此这里故意不忽略它们。
+
+# Streamlit 本地密钥（严禁提交）
+.streamlit/secrets.toml
+
+# 缓存与日志
+*.log
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# 操作系统 / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
